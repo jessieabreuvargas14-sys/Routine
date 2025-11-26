@@ -1,0 +1,36 @@
+/* Archivo: styles.css */
+
+/* -------------------------------------------
+   Estilos para los Botones "Bonitos" (btn-fancy)
+   Añade animación para un look profesional y funcional
+   ------------------------------------------- */
+.btn-fancy {
+    /* Transición suave para todos los cambios */
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    /* Sombra inicial suave */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+    /* Cursor de puntero */
+    cursor: pointer;
+}
+
+/* Efecto al pasar el mouse (hover) */
+.btn-fancy:hover {
+    /* Mueve ligeramente hacia arriba y aumenta la sombra */
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Efecto al hacer clic (active) */
+.btn-fancy:active {
+    /* Vuelve a su posición original para simular ser presionado */
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* -------------------------------------------
+   Estilos Adicionales para la Rutina Diaria
+   ------------------------------------------- */
+.routine-item input[type="checkbox"]:checked + span {
+    text-decoration: line-through;
+    color: #9ca3af; /* gray-400 */
+}
